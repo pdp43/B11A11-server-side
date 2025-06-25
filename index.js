@@ -120,13 +120,13 @@ async function run() {
 
     app.patch("/enrolled/:id", async (req, res) => {
       const id = req.params.id;
-      const { email } = req.body;
+      const { title } = req.body;
 
       const result = await enrolledCollection.updateOne(
         { _id: new ObjectId(id) },
         {
           $set: {
-            email,
+            title,
           },
         }
       );
