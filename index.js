@@ -86,7 +86,7 @@ async function run() {
       );
 
       res.send(result);
-      //res.json({ message: "Updated successfully", result });
+      
     });
 
     app.delete('/courses/:id', async (req, res) => {
