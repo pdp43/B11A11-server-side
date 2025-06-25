@@ -98,7 +98,7 @@ async function run() {
 
 
 
-    /// method operation for enrollment
+    //********************************* */
 
        app.get('/enrolled', async (req, res) => {
       const result = await enrolledCollection.find().toArray();
